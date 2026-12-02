@@ -4,6 +4,9 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    ignore:
+      # pinned to the log4j that Forge 1.8.9 ships at runtime
+      - dependency-name: "org.apache.logging.log4j:*"
   - package-ecosystem: github-actions
     directory: /
     schedule:
